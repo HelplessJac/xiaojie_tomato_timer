@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback } from 'react';
 
 const PomodoroTimer: React.FC = () => {
-  const WORK_TIME = 1 * 60; // 25 minutes in seconds
+  const WORK_TIME = 30 * 60; // 25 minutes in seconds
   const BREAK_TIME = 5 * 60; // 5 minutes in seconds
 
   const [timeLeft, setTimeLeft] = useState<number>(WORK_TIME);
